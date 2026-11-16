@@ -55,6 +55,9 @@ export async function Footer() {
 
 				<div className='grid grid-cols-2 gap-8 sm:grid-cols-4 lg:contents'>
 					<FooterColumn label='Menu'>
+						<TextLink variant='footer' href='/'>
+							Home
+						</TextLink>
 						{nav.map(item => (
 							<TextLink key={item.href} variant='footer' href={item.href}>
 								{item.label}
