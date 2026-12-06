@@ -162,7 +162,7 @@ export default function EcommerceCostPage() {
     <PageShell>
       <PageModifiedJsonLd path={PATH} name={TITLE} source="service" portrait />
       <Breadcrumbs
-        label="Ecommerce website cost"
+        label="E-Commerce website cost"
         path={PATH}
         parents={[
           { label: "Services", path: "/services" },
