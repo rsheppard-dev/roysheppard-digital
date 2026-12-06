@@ -107,9 +107,19 @@ const quoteSteps = [
 
 const faqs = [
   {
+    question: "How much does an online shop cost in the UK?",
+    answer:
+      "With me, online shops typically cost between £2,000 and £6,000, depending on the things listed above. That is my fee for designing and building the shop. A platform plan, payment fees and a domain name are paid to other companies, and they are listed above so nothing comes as a surprise. You get a written quote before any work begins, and the [website cost quiz](/website-cost) gives you an estimate based on your answers.",
+  },
+  {
     question: "Is £2,000 the final price?",
     answer:
       "No. It's where online shops start. The final price depends on the things listed above, and you get a written quote before any work begins, so you know the cost up front.",
+  },
+  {
+    question: "Does a ready-made platform cost less than a custom build?",
+    answer:
+      "Usually the build costs less and the shop goes live sooner, because the platform already handles the basics. You then pay the platform's monthly plan, and you work within what it can do. A custom build costs more to set up and suits shops with unusual needs. It has hosting costs instead of a platform plan. I'll explain which fits your shop before you decide.",
   },
   {
     question: "What does a website that isn't a shop cost?",
@@ -120,6 +130,11 @@ const faqs = [
     question: "Which platform will you build my shop on?",
     answer:
       "Whichever suits what you sell and how you want to run it. That might be a ready-made platform or a custom build, and I'll explain why before you decide.",
+  },
+  {
+    question: "What does it cost to run an online shop each month?",
+    answer:
+      "Running costs are paid to other companies: a platform plan or hosting, a small fee on each card payment, and a domain name each year. If you'd like me to look after the shop, my [hosting and care plans](/hosting-and-care) start at £45 a month, month to month, with hosting included. A ready-made platform's own plan is separate and is paid to the platform.",
   },
   {
     question: "Can I add and change products myself?",
@@ -157,17 +172,18 @@ export default function EcommerceCostPage() {
       <ServiceHeader
         heading="How much does an ecommerce website cost?"
         highlight="cost"
-        intro="Online shops start from £2,000. Here's what changes the price, what you pay for besides the build, and how I quote, so there are no surprises."
+        intro="Here's what changes the price of an online shop, what you pay for besides the build, and how I quote, so there are no surprises."
       />
 
       <div className="flex flex-col gap-6 border-t border-border-tan bg-tan px-6 py-14 sm:px-10 lg:gap-8 lg:px-35 lg:py-25">
         <h2 className="max-w-190 text-3xl font-semibold lg:text-[42px] lg:leading-[1.12]">
-          Online shops start from £2,000
+          What an online shop typically costs
         </h2>
         <div className="flex max-w-155 flex-col gap-4 text-base leading-relaxed text-muted-strong lg:text-lg">
           <p>
-            That is the starting point for a shop built around your products and how you sell them. Where your
-            shop lands above that depends on what it needs to do.
+            With me, online shops typically cost between £2,000 and £6,000. A simple shop with a small range of
+            products sits towards the lower end. A bigger catalogue, more ways of selling or links to other tools
+            move it up. Where yours lands depends on what it needs to do.
           </p>
           <p>
             I don&apos;t price from a menu. After I find out about your business I send a written quote, so the figure
@@ -241,6 +257,7 @@ export default function EcommerceCostPage() {
         items={[
           { label: "E-Commerce", href: "/ecommerce-watford" },
           { label: "Web Design", href: "/web-design-watford" },
+          { label: "Hosting and Care", href: "/hosting-and-care" },
         ]}
       />
     </PageShell>
